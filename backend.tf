@@ -6,4 +6,4 @@
 # }
 
 
-#Enable it when manually created Bucket & versioning enabled in GCP
+#"Enable it when manually created Bucket & versioning enabled in GCP"
