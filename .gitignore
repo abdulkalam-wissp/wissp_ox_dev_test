@@ -1,0 +1,14 @@
+
+# Terraform working directory
+.terraform/
+
+# Local state files (should never be committed)
+#terraform.tfstate
+#terraform.tfstate.backup
+
+# Crash logs
+#crash.log
+
+# Ignore variable files (optional — you can remove if you don't use them)
+#*.tfvars
+#*.tfvars.json
