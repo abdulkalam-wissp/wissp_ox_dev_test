@@ -1,3 +1,4 @@
+
 terraform {
   required_providers {
     google = {
@@ -10,4 +11,11 @@ terraform {
 provider "google" {
   project = var.project_id
   region  = var.region
+}
+
+module "gcs_bucket" {
+  source       = "../../modules/gcs_bucket"
+  project_id   = var.project_id
+  region       = var.region
+  bucket_name  = var.bucket_name
 }
