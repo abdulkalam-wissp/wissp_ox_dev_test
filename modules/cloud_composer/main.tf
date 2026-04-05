@@ -3,11 +3,11 @@ resource "google_service_account" "composer_sa" {
   display_name = "Service Account for Composer ${var.name}"
 }
 #added IAM role for service account
-resource "google_project_iam_member" "composer_worker_role" {
-  project = var.project_id
-  role    = "roles/composer.worker"
-  member  = "serviceAccount:${google_service_account.composer_sa.email}"
-}
+# resource "google_project_iam_member" "composer_worker_role" {
+#   project = var.project_id
+#   role    = "roles/composer.worker"
+#   member  = "serviceAccount:${google_service_account.composer_sa.email}"
+# }
 
 resource "google_composer_environment" "composer" {
   name   = var.name
