@@ -11,11 +11,9 @@ variable "bucket_name" {
 variable "location" {
   description = "Bucket location"
   type        = string
-  default     = "US"
 }
 
 variable "storage_class" {
   description = "GCS storage class"
   type        = string
-  default     = "STANDARD"
 }

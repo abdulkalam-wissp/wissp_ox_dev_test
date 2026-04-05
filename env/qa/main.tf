@@ -10,12 +10,12 @@ terraform {
 
 provider "google" {
   project = var.project_id
-  region  = var.region
+  location  = var.location
 }
 
 module "gcs_bucket" {
   source       = "../../modules/gcs_bucket"
   project_id   = var.project_id
-  region       = var.region
+  location       = var.location
   bucket_name  = var.bucket_name
 }
