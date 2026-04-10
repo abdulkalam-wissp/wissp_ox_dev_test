@@ -1,8 +1,9 @@
-
-# Terraform working directory
-.terraform/
-
-# Local state files (should never be committed)
-terraform.tfstate
-terraform.tfstate.backup
-
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+.terragrunt-cache
+*.swp
+.idea
+terraform.tfvars
+backend.tf
+local.Makefile
